@@ -1,0 +1,5 @@
+tensorflow
+tensorflow-datasets
+tensorflow-text
+numpy
+requests
